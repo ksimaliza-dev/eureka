@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Checkout') {
      steps {
-                git branch: 'main', url: 'https://github.com/gabo109/eureka.git', credentialsId: 'github-credentials'
+                git branch: 'main', url: 'https://github.com/ksimaliza-dev/eureka.git', credentialsId: 'github-credentials'
             }
         }
 
